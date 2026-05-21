@@ -1,0 +1,52 @@
+{
+  "name": "navongo-bridge",
+  "version": "1.0.0",
+  "description": "Modern full-featured dropshipping e-commerce platform aggregating products from Amazon, eBay, Jumia, and Alibaba",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "format": "prettier --write .",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "next": "^14.0.0",
+    "tailwindcss": "^3.3.0",
+    "framer-motion": "^10.16.0",
+    "axios": "^1.6.0",
+    "zustand": "^4.4.0",
+    "jwt-decode": "^4.0.0",
+    "next-auth": "^4.24.0",
+    "stripe": "^13.0.0",
+    "ethers": "^6.9.0",
+    "web3": "^1.10.0",
+    "elastic": "^8.10.0",
+    "socket.io-client": "^4.7.0",
+    "react-hook-form": "^7.48.0",
+    "zod": "^3.22.0",
+    "recharts": "^2.10.0",
+    "date-fns": "^2.30.0",
+    "lucide-react": "^0.292.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.2.0",
+    "prettier": "^3.0.0",
+    "eslint": "^8.50.0",
+    "eslint-config-next": "^14.0.0",
+    "@tailwindcss/forms": "^0.5.6",
+    "@tailwindcss/typography": "^0.5.10"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
