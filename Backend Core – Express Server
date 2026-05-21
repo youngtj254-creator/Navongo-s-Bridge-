@@ -1,0 +1,27 @@
+// backend/src/index.ts
+import express from 'express';
+import cors from 'cors';
+import helmet from 'helmet';
+import rateLimit from 'express-rate-limit';
+import authRoutes from './routes/auth';
+import productRoutes from './routes/products';
+import paymentRoutes from './routes/payments';
+import adminRoutes from './routes/admin';
+import { errorHandler } from './middleware/errorHandler';
+
+const app = express();
+
+app.use(helmet());
+app.use(cors());
+app.use(express.json());
+app.use(rateLimit({ windowMs: 15 * 60 * 1000, max: 100 }));
+
+app.use('/api/auth', authRoutes);
+app.use('/api/products', productRoutes);
+app.use('/api/payments', paymentRoutes);
+app.use('/api/admin', adminRoutes);
+
+app.use(errorHandler);
+
+const PORT = process.env.PORT || 4000;
+app.listen(PORT, () => console.log(`Navongo’s Bridge API on port ${PORT}`));
